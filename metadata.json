@@ -1,0 +1,6 @@
+{
+  "name": "FinWell",
+  "description": "A elegant wealth management and spending analysis dashboard with interactive transfers, transactions tracking, and budget health analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
